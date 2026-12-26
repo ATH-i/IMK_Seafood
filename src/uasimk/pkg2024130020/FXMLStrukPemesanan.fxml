@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="644.0" prefWidth="861.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uasimk.pkg2024130020.FXMLStrukPemesananController">
+   <children>
+      <Label layoutX="204.0" layoutY="185.0" opacity="0.17" prefHeight="147.0" prefWidth="461.0" rotate="30.0" text="LAUTAN">
+         <font>
+            <Font name="MS Gothic" size="140.0" />
+         </font>
+      </Label>
+      <Label layoutX="219.0" layoutY="272.0" opacity="0.17" prefHeight="227.0" prefWidth="421.0" rotate="30.0" text="Seafood ">
+         <font>
+            <Font name="Pristina" size="140.0" />
+         </font>
+      </Label>
+      <Label layoutX="253.0" layoutY="14.0" text="Hasil Output Pemesanan Seafood">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Separator layoutX="75.0" layoutY="56.0" prefHeight="13.0" prefWidth="743.0" />
+      <Label fx:id="lblpemesan" layoutX="263.0" layoutY="82.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="82.0" text="Nama Pemesan      :">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="134.0" text="Menu yang Dipesan :">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbldipesan" layoutX="263.0" layoutY="134.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="194.0" text="Jumlah Makanan">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="241.0" text="Jumlah Minuman">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbltotmakan" layoutX="514.0" layoutY="194.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbltotminum" layoutX="514.0" layoutY="241.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbljumakan" layoutX="224.0" layoutY="194.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbljuminum" layoutX="224.0" layoutY="241.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="325.0" layoutY="194.0" text="x">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="325.0" layoutY="241.0" text="x">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblhrgminu" layoutX="347.0" layoutY="241.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblhrgmak" layoutX="347.0" layoutY="194.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="482.0" layoutY="241.0" text="=">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="482.0" layoutY="194.0" text="=">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="514.0" layoutY="321.0" text="_______________________________+" />
+      <Label layoutX="19.0" layoutY="287.0" text="Sambal">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblhrgsamb" layoutX="514.0" layoutY="287.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="370.0" text="SubTotal">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="418.0" text="Pajak">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblsub" layoutX="514.0" layoutY="370.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbltax" layoutX="514.0" layoutY="418.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="514.0" layoutY="498.0" text="_______________________________+" />
+      <Label layoutX="14.0" layoutY="539.0" text="Total Pembayaran">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbltotal" layoutX="516.0" layoutY="539.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnbalik" layoutX="397.0" layoutY="589.0" mnemonicParsing="false" onAction="#balikklik" text="Kembali">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="18.0" />
+         </font>
+      </Button>
+      <Label fx:id="lbldiskon" layoutX="514.0" layoutY="466.0" text="Label">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="19.0" layoutY="466.0" text="Diskon">
+         <font>
+            <Font name="Lucida Sans Typewriter Regular" size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
